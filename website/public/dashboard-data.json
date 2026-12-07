@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-06T15:25:31.073Z",
-  "date": "2026-12-06",
+  "generatedAt": "2026-12-07T18:49:18.498Z",
+  "date": "2026-12-07",
   "dailyFact": {
-    "fact": "The CLI supports interactive mode, one-shot prompts, and machine-readable JSON/RPC modes.",
-    "index": 7,
+    "fact": "AIRIS has a theme system with dark, graphite, and tokyo-night built-in themes.",
+    "index": 8,
     "total": 21
   },
   "analysis": {
