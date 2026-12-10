@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-09T20:15:59.767Z",
-  "date": "2026-12-09",
+  "generatedAt": "2026-12-10T22:10:55.083Z",
+  "date": "2026-12-10",
   "dailyFact": {
-    "fact": "AIRIS has an extension system that supports custom tools, themes, skills, and providers.",
-    "index": 10,
+    "fact": "The Termux installation path allows running AIRIS on Android devices.",
+    "index": 11,
     "total": 21
   },
   "analysis": {
