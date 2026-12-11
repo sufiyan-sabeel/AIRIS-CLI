@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-10T22:10:55.083Z",
-  "date": "2026-12-10",
+  "generatedAt": "2026-12-11T23:02:14.104Z",
+  "date": "2026-12-11",
   "dailyFact": {
-    "fact": "The Termux installation path allows running AIRIS on Android devices.",
-    "index": 11,
+    "fact": "AIRIS has a session system that supports listing, resuming, forking, naming, and exporting sessions.",
+    "index": 12,
     "total": 21
   },
   "analysis": {
