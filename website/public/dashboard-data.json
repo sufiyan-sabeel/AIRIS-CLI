@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-16T16:52:49.332Z",
-  "date": "2026-12-16",
+  "generatedAt": "2026-12-17T12:39:18.085Z",
+  "date": "2026-12-17",
   "dailyFact": {
-    "fact": "AIRIS supports OAuth-based authentication for Anthropic and other providers.",
-    "index": 17,
+    "fact": "The ship workflow state persists in `.airis/ship/` for interrupted workflow resumption.",
+    "index": 18,
     "total": 21
   },
   "analysis": {
