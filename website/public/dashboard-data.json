@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-26T12:40:13.578Z",
-  "date": "2026-12-26",
+  "generatedAt": "2026-12-27T12:52:22.823Z",
+  "date": "2026-12-27",
   "dailyFact": {
-    "fact": "AIRIS has a self-debugging system that learns from error patterns.",
-    "index": 6,
+    "fact": "The CLI supports interactive mode, one-shot prompts, and machine-readable JSON/RPC modes.",
+    "index": 7,
     "total": 21
   },
   "analysis": {
