@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-29T14:44:41.756Z",
-  "date": "2026-12-29",
+  "generatedAt": "2026-12-30T13:52:34.523Z",
+  "date": "2026-12-30",
   "dailyFact": {
-    "fact": "The project includes native Go binaries for file search (aisearch) and web fetching (aifetch).",
-    "index": 9,
+    "fact": "AIRIS has an extension system that supports custom tools, themes, skills, and providers.",
+    "index": 10,
     "total": 21
   },
   "analysis": {
