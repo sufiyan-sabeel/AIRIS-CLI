@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-31T14:05:38.645Z",
-  "date": "2026-12-31",
+  "generatedAt": "2027-01-01T14:43:21.023Z",
+  "date": "2027-01-01",
   "dailyFact": {
-    "fact": "The Termux installation path allows running AIRIS on Android devices.",
-    "index": 11,
+    "fact": "AIRIS has a trust system that controls access to project-local resources and mutation tools.",
+    "index": 19,
     "total": 21
   },
   "analysis": {
