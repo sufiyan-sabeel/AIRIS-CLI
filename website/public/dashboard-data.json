@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2027-01-01T14:43:21.023Z",
-  "date": "2027-01-01",
+  "generatedAt": "2027-01-02T13:16:23.869Z",
+  "date": "2027-01-02",
   "dailyFact": {
-    "fact": "AIRIS has a trust system that controls access to project-local resources and mutation tools.",
-    "index": 19,
+    "fact": "The coding agent can read, write, edit, grep, find, and ls files in the project.",
+    "index": 20,
     "total": 21
   },
   "analysis": {
